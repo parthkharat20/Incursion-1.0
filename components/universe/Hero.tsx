@@ -1,5 +1,6 @@
 'use client';
 
+import Link from 'next/link';
 import { REGISTER_URL } from '../../lib/content';
 
 export default function Hero() {
@@ -44,6 +45,13 @@ export default function Hero() {
               <path d="M0 4h17M13 1l4 3-4 3" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </a>
+          <Link href="/problems" className="universe-btn-highlight">
+            <span className="universe-btn-highlight-dot" aria-hidden="true" />
+            <span>Problem Statements &amp; PPT</span>
+            <svg viewBox="0 0 18 8" fill="none" stroke="currentColor" width="14" height="8" aria-hidden="true">
+              <path d="M0 4h17M13 1l4 3-4 3" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+            </svg>
+          </Link>
           <a href="#tracks" className="universe-btn-secondary">
             Explore Battlegrounds
           </a>

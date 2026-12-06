@@ -78,16 +78,6 @@ export default function Footer() {
                 </a>
               </li>
               <li>
-                <a
-                  href="https://discord.gg/QYQZBEmgQ"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  title="Incursion Discord Community"
-                >
-                  Discord: Join Server ↗
-                </a>
-              </li>
-              <li>
                 <a href="https://www.instagram.com/gdg.dit" target="_blank" rel="noopener noreferrer">
                   Instagram: @gdg.dit ↗
                 </a>
@@ -100,11 +90,6 @@ export default function Footer() {
               <li>
                 <a href="mailto:gdg.dit@dypvp.edu.in">
                   Email: gdg.dit@dypvp.edu.in
-                </a>
-              </li>
-              <li>
-                <a href="https://discord.gg/QYQZBEmgQ" target="_blank" rel="noopener noreferrer">
-                  Join our Discord
                 </a>
               </li>
               <div className="universe-footer-contacts-row">
