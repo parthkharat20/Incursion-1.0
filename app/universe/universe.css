@@ -391,13 +391,14 @@ header.universe-navbar {
 }
 
 .universe-section-title {
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: clamp(36px, 5vw, 64px);
-  line-height: 1.05;
+  font-family: var(--sans);
+  font-style: normal;
+  font-weight: 800;
+  font-size: clamp(30px, 4.2vw, 50px);
+  line-height: 1.12;
   color: var(--ink);
   margin-bottom: 16px;
-  letter-spacing: 0.02em;
+  letter-spacing: -0.02em;
 }
 
 .universe-section-desc {
@@ -2074,7 +2075,7 @@ footer.universe-footer {
   width: calc(33.333% - 16px);
   min-width: 320px;
   max-width: 390px;
-  border-radius: 16px;
+  border-radius: 4px;
   background: rgba(8, 16, 12, 0.94);
   border: 1px solid rgba(63, 224, 142, 0.28);
   padding: 28px 24px 26px;
@@ -2250,12 +2251,13 @@ footer.universe-footer {
 }
 
 .doom-card-title {
-  font-family: var(--serif, 'Playfair Display', serif);
-  font-style: italic;
-  font-size: 25px;
+  font-family: var(--sans);
+  font-style: normal;
+  font-size: 22px;
   font-weight: 800;
+  letter-spacing: -0.015em;
   color: #ffffff;
-  line-height: 1.1;
+  line-height: 1.2;
   margin: 0 0 4px;
 }
 
@@ -3043,12 +3045,13 @@ footer.universe-footer {
 }
 
 .problems-hero-title {
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: clamp(32px, 5vw, 56px);
-  line-height: 1.08;
+  font-family: var(--sans);
+  font-style: normal;
+  font-weight: 800;
+  font-size: clamp(30px, 4.4vw, 52px);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
   color: #ffffff;
-  text-transform: uppercase;
   margin: 14px auto 16px;
 }
 
@@ -3080,7 +3083,7 @@ footer.universe-footer {
   backdrop-filter: blur(18px);
   -webkit-backdrop-filter: blur(18px);
   border: 1px solid rgba(183, 155, 104, 0.45);
-  border-radius: 8px;
+  border-radius: 4px;
   box-shadow: 0 12px 36px rgba(0, 0, 0, 0.65), 0 0 28px rgba(183, 155, 104, 0.14);
 }
 
@@ -3114,8 +3117,11 @@ footer.universe-footer {
 }
 
 .problems-template-title {
+  font-family: var(--sans);
+  font-style: normal;
   font-size: 18px;
   font-weight: 700;
+  letter-spacing: -0.01em;
   color: #ffffff;
   margin-bottom: 4px;
 }
@@ -3274,11 +3280,12 @@ footer.universe-footer {
 }
 
 .problems-sector-title {
-  font-family: var(--serif);
-  font-style: italic;
-  font-size: clamp(24px, 3vw, 34px);
+  font-family: var(--sans);
+  font-style: normal;
+  font-weight: 800;
+  font-size: clamp(22px, 2.8vw, 32px);
   color: #ffffff;
-  letter-spacing: 0.03em;
+  letter-spacing: -0.015em;
   margin-bottom: 4px;
 }
 
@@ -3385,10 +3392,13 @@ footer.universe-footer {
 }
 
 .problems-ps-title {
+  font-family: var(--sans);
+  font-style: normal;
   font-size: 15px;
   font-weight: 700;
+  letter-spacing: -0.01em;
   color: #ffffff;
-  line-height: 1.35;
+  line-height: 1.38;
 }
 
 .problems-ps-summary {
@@ -3711,8 +3721,11 @@ footer.universe-footer {
 }
 
 .problems-modal-title {
+  font-family: var(--sans);
+  font-style: normal;
   font-size: 20px;
   font-weight: 700;
+  letter-spacing: -0.01em;
   color: #ffffff;
   line-height: 1.3;
 }

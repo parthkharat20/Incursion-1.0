@@ -54,11 +54,12 @@ export default function Footer() {
           <div>
             <div className="universe-footer-col-title">Command Navigation</div>
             <ul className="universe-footer-links">
-              <li><a href="#about">About Event &amp; Eligibility</a></li>
-              <li><a href="#tracks">5 Hackathon Tracks</a></li>
-              <li><a href="#schedule">Timeline &amp; Schedule</a></li>
-              <li><a href="#prizes">Prize Pool (₹2 Lakh)</a></li>
-              <li><a href="#sponsors">Partners &amp; Organizers</a></li>
+              <li><Link href="/universe#about">About Event &amp; Eligibility</Link></li>
+              <li><Link href="/universe#tracks">5 Hackathon Tracks</Link></li>
+              <li><Link href="/problems">Problem Statements &amp; PPT</Link></li>
+              <li><Link href="/universe#schedule">Timeline &amp; Schedule</Link></li>
+              <li><Link href="/universe#prizes">Prize Pool (₹2 Lakh)</Link></li>
+              <li><Link href="/universe#sponsors">Partners &amp; Organizers</Link></li>
               <li><Link href="/countdown">Doomsday Clock Countdown</Link></li>
             </ul>
           </div>
