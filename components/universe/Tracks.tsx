@@ -94,7 +94,7 @@ export default function Tracks() {
         <div className="doom-tracks-header">
           <div className="universe-eyebrow">
             <Sparkles className="inline-block w-3.5 h-3.5 mr-1 text-emerald-400" />
-            Battleground Domains // Latverian Incursion Deck
+            Battleground Domains · Latverian Incursion Deck
           </div>
 
           <h2 id="tracks-section-heading" className="universe-section-title">

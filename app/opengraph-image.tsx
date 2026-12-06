@@ -81,7 +81,7 @@ export default async function Image() {
               textTransform: 'uppercase',
             }}
           >
-            30–31 January 2027 // Pune, India
+            30–31 January 2027 · Pune, India
           </div>
         </div>
 

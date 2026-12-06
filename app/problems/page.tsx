@@ -81,7 +81,7 @@ function ProblemsContent() {
 
             <div className="universe-eyebrow" style={{ display: 'inline-flex', alignItems: 'center', gap: '8px' }}>
               <Sparkles className="w-3.5 h-3.5 text-emerald-400" />
-              <span>Official Challenge Dossier // 5 Tracks · 20 Problem Statements</span>
+              <span>Official Challenge Dossier · 5 Tracks · 20 Problem Statements</span>
             </div>
 
             <h1 className="problems-hero-title">
@@ -202,7 +202,7 @@ function ProblemsContent() {
                     <div>
                       <div className="doom-sector-badge" style={{ marginBottom: '10px' }}>
                         <span className="doom-dot" />
-                        <span>{track.sectorId} // 4 PROBLEM STATEMENTS</span>
+                        <span>{track.sectorId} · 4 PROBLEM STATEMENTS</span>
                       </div>
                       <h2 className="problems-sector-title">{track.name}</h2>
                       <div className="doom-card-tag">{track.tag}</div>

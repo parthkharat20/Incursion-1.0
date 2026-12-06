@@ -14,7 +14,7 @@ export default function Hero() {
             alt="GDG on Campus Dr. D. Y. Patil Institute of Technology Pune Logo"
             style={{ height: '16px', width: 'auto', display: 'block' }}
           />
-          <span>GDG on Campus // DYPIT Pune presents</span>
+          <span>GDG on Campus · DYPIT Pune presents</span>
         </div>
 
         {/* Main Title */}
