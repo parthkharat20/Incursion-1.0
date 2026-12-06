@@ -391,14 +391,13 @@ header.universe-navbar {
 }
 
 .universe-section-title {
-  font-family: var(--sans);
-  font-style: normal;
-  font-weight: 800;
-  font-size: clamp(30px, 4.2vw, 50px);
-  line-height: 1.12;
+  font-family: var(--serif);
+  font-style: italic;
+  font-size: clamp(36px, 5vw, 64px);
+  line-height: 1.05;
   color: var(--ink);
   margin-bottom: 16px;
-  letter-spacing: -0.02em;
+  letter-spacing: 0.02em;
 }
 
 .universe-section-desc {
@@ -2251,13 +2250,12 @@ footer.universe-footer {
 }
 
 .doom-card-title {
-  font-family: var(--sans);
-  font-style: normal;
-  font-size: 22px;
+  font-family: var(--serif, 'Playfair Display', serif);
+  font-style: italic;
+  font-size: 25px;
   font-weight: 800;
-  letter-spacing: -0.015em;
   color: #ffffff;
-  line-height: 1.2;
+  line-height: 1.1;
   margin: 0 0 4px;
 }
 
